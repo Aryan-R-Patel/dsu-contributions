@@ -1,4 +1,4 @@
-This repository documents my contributions during my internship at the Digital Scholarship Unit (DSU), University of Toronto Scarborough Library.
+This repository documents my contributions during my internship at the Digital Scholarship Unit (DSU), University of Toronto Scarborough Library.\
 Tech Stack: **Python, PHP, Drupal, Google Cloud Platform (GCP), Gemini API**
 
 ## Islandora (open source digital repository platform)
@@ -6,7 +6,7 @@ Tech Stack: **Python, PHP, Drupal, Google Cloud Platform (GCP), Gemini API**
 - Fixed AJAX dependency issue (infinite spinner) ([PR](https://github.com/Islandora/advanced_search/pull/92))
 - Added `rel="nofollow"` option to links ([PR](https://github.com/Islandora/advanced_search/pull/90))
 - Fixed AJAX reset button errors ([PR](https://github.com/Islandora/advanced_search/pull/88))
-- Text Overlay refactor (dependency injection) ([PR](https://github.com/Islandora/islandora_mirador/pull/62))
+- Text Overlay configuration refactor (dependency injection) ([PR](https://github.com/Islandora/islandora_mirador/pull/62))
 
 ## Digital UTSC - Internal Modules
 - Custom Drupal module for storing XML metadata records into nodes ([Repo](https://github.com/digitalutsc/static_metadata_records))
