@@ -1,4 +1,4 @@
-This repository documents my contributions during my internship at the Digital Scholarship Unit (DSU), University of Toronto Scarborough Library.\
+This repository documents my contributions during my [internship](https://digital.utsc.utoronto.ca/aryan-patel) at the Digital Scholarship Unit (DSU), University of Toronto Scarborough Library.\
 Tech Stack: **Python, PHP, Drupal, Google Cloud Platform (GCP), Gemini API**
 
 ## Islandora (open source digital repository platform)
